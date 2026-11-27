@@ -10,8 +10,10 @@ This resourcepack adds mod compatibility for [Evolved Lights](https://modrinth.c
 
 # Compatibility List
 
+[Supplementaries](https://modrinth.com/mod/supplementaries)  
 [Enderscape](https://modrinth.com/mod/enderscape)  
-[Better Archeology](https://modrinth.com/mod/better-archeology)
+[Better Archeology](https://modrinth.com/mod/better-archeology)  
+[Infernal Expansion Redux](https://modrinth.com/mod/infernal-expansion-redux)
 
 ---
 
@@ -21,3 +23,5 @@ This resourcepack adds mod compatibility for [Evolved Lights](https://modrinth.c
 The mod you need compatibility for isn't there? **Open a suggestion on [GitHub](https://github.com/Fyoncle/Evolved-Lights-Compats/issues)!**
 
 </div>
+
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://billing.kinetichosting.com/aff.php?aff=1616)
